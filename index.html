@@ -1,0 +1,310 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103c30">
+  <meta name="description"
+    content="Mosegere RHS & Hostels — rooms, resident information and hostel enquiries in Kegogi, Kenya.">
+  <title>Mosegere RHS & Hostels | Kegogi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mosegere home">
+      <span class="brand-mark">M</span><span class="brand-name">MOSEGERE <small>RHS & HOSTELS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#rooms">Rooms</a><a href="#features">Facilities</a><a href="#about">About</a><a
+        href="#contact">Contact</a>
+      <button class="button button-small" data-open="authModal">Resident portal</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay">
+        <img class="image" src="js/images/aeliar view.jpg" alt="">
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO MOSEGERE RHS & HOSTELS</span>
+        <h1>A place to feel<br><em>at home.</em></h1>
+        <p>Explore comfortable, convenient residential and student accommodation. Get in touch with management to
+          confirm room availability, prices and viewing arrangements.</p>
+        <div class="hero-actions"><a class="button" href="#rooms">Explore rooms <span>↗</span></a><a
+            class="button button-ghost" href="#contact">Contact management</a></div>
+        <div class="hero-note">⌖ Kegogi, Kenya · Near Zeva Medical Centre</div>
+      </div>
+      <div class="hero-stamp"><b>MOSEGERE</b><span>RHS & HOSTELS</span><small>KEGOGI,KISII· KENYA</small></div>
+    </section>
+
+    <section class="quick-facts" aria-label="Hostel highlights">
+      <div><b>24/7</b><span>Water availability*</span></div>
+      <div><b>Free Wi-Fi</b><span>Internet access*</span></div>
+      <div><b>Security</b><span>Resident-focused*</span></div>
+      <div><b>Token meter</b><span>Electricity arrangement*</span></div>
+    </section>
+
+    <section class="section" id="rooms">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR SPACE</span>
+          <h2>Rooms to let</h2>
+        </div>
+      </div>
+      <div class="room-toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter rooms">
+          <button class="filter active" data-filter="all">All rooms</button><button class="filter"
+            data-filter="Single">Single</button><button class="filter" data-filter="Self">Self-contained</button><button
+            class="filter" data-filter="Bedroom">1 bedroom</button>
+        </div>
+        <select id="availabilityFilter" aria-label="Filter by availability">
+          <option value="all">All statuses</option>
+          <option value="vacant">Vacant</option>
+          <option value="occupied">Occupied</option>
+        </select>
+      </div>
+      <div class="room-grid" id="roomGrid"></div>
+
+    </section>
+
+    <section class="feature-section" id="features">
+      <div class="section">
+        <div class="section-heading light">
+          <div><span class="eyebrow">MADE FOR EVERYDAY LIVING</span>
+            <h2>Facilities & features</h2>
+          </div>
+
+        </div>
+        <div class="feature-grid">
+
+          <article><span>◉</span>
+
+            <h3>Water supply</h3>
+            <img class="imag" src="js/images/water.jpg" alt="">
+            <p>Water availability information provided by management.</p>
+          </article>
+          <article><span>⌁</span>
+            <h3>Wi-Fi access</h3>
+            <p>Internet access for residents, subject to service availability.</p>
+          </article>
+          <article><span>▣</span>
+            <h3>Security</h3>
+            <img class="imag" src="js/images/secure.jpg" alt="">
+            <p>Security arrangements intended for hostel residents.</p>
+          </article>
+          <article><span>ϟ</span>
+            <h3>Own token meter</h3>
+            <img class="imag" src="js/images/stima.jpg" alt="">
+            <p>Individual electricity token meter arrangement.</p>
+          </article>
+          <article><span>⌖</span>
+            <h3>Convenient access</h3>
+            <img class="img" alt="">
+            <p>Original listing highlights access to roads, market and school.</p>
+          </article>
+          <article><span>＋</span>
+            <h3>Near medical care</h3>
+            <img class="img" alt="">
+            <p>Near Zeva Medical Centre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-image" role="img" aria-label="Comfortable residential interior"></div>
+      <div class="about-copy"><span class="eyebrow">ABOUT MOSEGERE</span>
+        <h2>Comfort, convenience<br>and community.</h2>
+        <p>Mosegere RHS & Hostels is located at Kegogi, approximately 400 metres from Kegogi market and200 metres from
+          Zeva Medical Centre.</p>
+        <ul class="amenities">
+          <li>✓ Secure location</li>
+          <li>✓ Easy access</li>
+          <li>✓ Near medical care</li>
+          <li>✓ Clean water</li>
+        </ul>
+        <a class="text-link" href="#contact">Ask about the property ↗</a>
+      </div>
+    </section>
+
+    <section class="section resident-info">
+      <div class="section-heading">
+        <div><span class="eyebrow">GOOD TO KNOW</span>
+          <h2>House rules & location</h2>
+        </div>
+        <p>Use these as a starting point and confirm the current tenancy agreement with management.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>📜 House rules</h3>
+          <ol>
+            <li>Pay rent before the 5th, as stated on the original page.</li>
+            <li>Avoid noise after 10 PM.</li>
+            <li>No subletting without approval.</li>
+            <li>Keep rooms and shared areas clean.</li>
+            <li>Deposit terms are subject to the tenancy agreement and inspection.</li>
+            <li>Give one month's notice, as stated on the original page.</li>
+          </ol>
+        </article>
+        <article class="info-card map-card">
+          <h3>📍 Find us</h3>
+          <p>location</p><iframe title="Map showing Kegogi, Kenya"
+            src="https://www.google.com/maps?q=Kegogi,+Kenya&output=embed" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </article>
+      </div>
+    </section>
+
+    <section class="section updates-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">WHAT'S HAPPENING</span>
+          <h2>News & announcements</h2>
+        </div>
+        <p>Notices and photos posted .</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>📢 Announcements</h3>
+          <div id="announcementFeed">
+            <p class="muted">No announcements yet.</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <h3>📷 Photos & videos</h3>
+          <div id="mediaFeed">
+            <p class="muted">No media has been posted yet.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-grid">
+        <div class="contact-copy"><span class="eyebrow">GET IN TOUCH</span>
+          <h2>Let's find<br>your space.</h2>
+          <p>Ask about room availability, rental prices, deposits or arranging a visit.</p>
+          <div class="contact-item"><small>LOCATION</small><b>Kegogi, Kenya · Near Zeva Medical Centre</b></div>
+
+          <details>
+            <summary>Reach out</summary>
+            <div class="contact-item"><small>PHONE / WHATSAPP</small><b>0706 407 311</b></div>
+            <div class="contact-item"><small>BUSINESS WHATSAPP</small><b>0710 636 502</b></div>
+            <div class="contact-item"><small>EMAIL</small><b>edujrnmic@gmail.com</b></div>
+          </details>
+        </div>
+        <form class="contact-form" id="enquiryForm">
+          <h3>Send an enquiry</h3>
+          <label for="enquiryName">Your name</label><input id="enquiryName" name="name" required>
+          <label for="enquiryPhone">Phone number</label><input id="enquiryPhone" name="phone" required>
+          <label for="enquiryRoom">Room of interest</label><select id="enquiryRoom" name="room">
+            <option value="">Select a room</option>
+            <option>A1</option>
+            <option>A2</option>
+            <option>A3</option>
+            <option>A4</option>
+            <option>A5</option>
+            <option>Single Room</option>
+            <option>Student Accommodation</option>
+            <option>Hostel Accommodation</option>
+            <option>Other</option>
+
+          </select>
+          <label for="enquiryMessage">Message</label><textarea id="enquiryMessage" name="message" rows="4"
+            required></textarea>
+          <button class="button button-full" type="submit">Send via WhatsApp ↗</button>
+        </form>
+      </div>
+
+    </section>
+  </main>
+  <!-- AI assitant Chatbot -->
+  <button class="chat-button" id="chatButton" onclick="toggleChat()">💬</button>
+
+  <div class="chat-window" id="chatWindow" hidden>
+    <div class="chat-header">
+      <strong>Mosegere Assistant</strong>
+      <button onclick="toggleChat()">×</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <p class="bot-message">
+        Hello! Welcome to Mosegere RHS & Hostels.
+        How can I help you?
+      </p>
+    </div>
+
+    <form id="chatForm">
+      <input style="width: 70%; padding: 10px; " id="chatInput" placeholder="Ask a question..." required>
+      <button style="background: rebeccapurple; color: rgb(75, 168, 13); border-radius: 10px;"
+        type="submit">Send</button>
+    </form>
+  </div>
+
+
+
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark">M.h</span><span class="brand-name">MOSEGERE
+        <small>RHS & HOSTELS</small></span></a>
+    <p>Residential & student accommodation · Kegogi, Kenya</p>
+    <div class="social-links">
+      <a href="https://wa.me/254706407311" target="_blank" rel="noopener">WhatsApp</a><a
+        href="https://wa.me/254710636502" target="_blank" rel="noopener">Business WhatsApp</a><a
+        href="https://www.instagram.com/micedujrn" target="_blank" rel="noopener">Instagram</a><a
+        href="https://www.facebook.com/profile.php?id=61578212519644" target="_blank" rel="noopener">Facebook</a><a
+        href="https://www.tiktok.com/@edujrn254" target="_blank" rel="noopener">TikTok</a><a
+        href="mailto:edujrnmic@gmail.com">Email</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Mosegere RHS & Hostels</span><button class="footer-login"
+        data-open="authModal">Manager /Tenant</button></div>
+  </footer>
+
+  <!-- Browser-only resident and manager demo -->
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-panel"><button class="modal-close" data-close aria-label="Close">×</button><span
+        class="eyebrow">RESIDENT PORTAL</span>
+      <h2 id="authHeading">Sign in</h2>
+      <div class="auth-tabs"><button class="active" data-tab="login">Sign in</button><button data-tab="register">Create
+          account</button></div>
+      <form id="loginForm"><label>Phone number / manager username</label><input name="identity"
+          required><label>Password</label><input name="password" type="password" required><button
+          class="button button-full">Sign in</button></form>
+      <form id="registerForm" class="hidden"><label>Full name</label><input name="name" required><label>Phone
+          number</label><input name="phone" required><label>Create password</label><input name="password"
+          type="password" minlength="6" required><button class="button button-full">Create account</button></form>
+      <p class="form-note" id="authMessage">accounts are stored only in this browser.</p>
+      <p class="demo-hint" hidden>Manager demo: username <b>manager</b>, password <b>demo123</b></p>
+    </section>
+  </div>
+
+  <div class="modal" id="tenantModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-panel modal-wide"><button class="modal-close" data-close>×</button><span
+        class="eyebrow">TENANT</span>
+      <h2>My resident space</h2>
+      <div id="tenantDashboard"></div>
+    </section>
+  </div>
+  <div class="modal" id="managerModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-panel modal-wide"><button class="modal-close" data-close>×</button><span
+        class="eyebrow">MANAGEMENT</span>
+      <h2>Hostel dashboard</h2>
+      <div id="managerDashboard"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
